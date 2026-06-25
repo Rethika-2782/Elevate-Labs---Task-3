@@ -1,13 +1,20 @@
 {
   "name": "books-rest-api",
   "version": "2.0.0",
-  "description": "Production-grade Books REST API with live dashboard — Node.js & Express",
+  "description": "Production-grade Books REST API with live dashboard \u2014 Node.js & Express",
   "main": "index.js",
   "scripts": {
-    "start":  "node index.js",
-    "dev":    "nodemon index.js"
+    "start": "node init && node index.js",
+    "dev": "node init && nodemon index.js"
   },
-  "keywords": ["rest-api", "express", "nodejs", "books", "crud", "dashboard"],
+  "keywords": [
+    "rest-api",
+    "express",
+    "nodejs",
+    "books",
+    "crud",
+    "dashboard"
+  ],
   "license": "MIT",
   "dependencies": {
     "express": "^4.18.2"
